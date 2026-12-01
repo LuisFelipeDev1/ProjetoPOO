@@ -1,6 +1,6 @@
 # Sistema de Gerenciamento de Restaurante — POO (GCET1065)
 
-Sistema desenvolvido em Java para a disciplina de **Programação Orientada a Objetos (GCET1065)**, modelando o fluxo operacional completo de um restaurante: atendimento em salão por regiões, pedidos agendados, entregas em domicílio com otimização de rota, devoluções de itens, pagamentos fracionados, emissão de ordens gerenciais e relatórios administrativos.
+Sistema desenvolvido em Java para a disciplina de **Programação Orientada a Objetos (GCET1065)**, modelando o fluxo operacional completo de um restaurante: atendimento em salão por regiões, pedidos agendados, entregas em domicílio com otimização de rota, devoluções de itens, pagamentos fracionados, emissão de ordens gerenciais e relatórios administrativos. Desenvolvido por: Luis Felipe, Gabriel Sódre e Marcus Felipe.
 
 ---
 
